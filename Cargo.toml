@@ -1,0 +1,24 @@
+[package]
+name = "portmgr"
+version = "0.1.0"
+edition = "2021"
+description = "A developer tool that allocates, tracks, and reserves host ports for local development"
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[[bin]]
+name = "portmgr"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1.0"
+rusqlite = { version = "0.30", features = ["bundled"] }
+anyhow = "1.0"
+dirs = "5.0"
+tokio = { version = "1.0", features = ["full"] }
+regex = "1.10"
+url = "2.4"
+chrono = { version = "0.4", features = ["serde"] }
