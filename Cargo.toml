@@ -1,10 +1,10 @@
 [package]
+license-file = "LICENSE"
 name = "portmgr"
 version = "0.1.0"
 edition = "2021"
 description = "A developer tool that allocates, tracks, and reserves host ports for local development"
 authors = ["Your Name <your.email@example.com>"]
-license = "MIT"
 
 [[bin]]
 name = "portmgr"
